@@ -1,0 +1,42 @@
+appId: com.kothaflow.desktop
+productName: KothaFlow
+copyright: Copyright © 2026 KothaFlow
+asar: true
+npmRebuild: false
+directories:
+  output: release
+  buildResources: build
+files:
+  - out/**/*
+  - package.json
+  - '!node_modules/**/*'
+extraResources:
+  - from: backend/dist/kothaflow-backend
+    to: backend
+  - from: resources/hotkey-monitor.ps1
+    to: hotkey-monitor.ps1
+  - from: resources/send-paste.ps1
+    to: send-paste.ps1
+  - from: resources/icon.png
+    to: icon.png
+win:
+  executableName: KothaFlow
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+  artifactName: ${productName}-${version}-${arch}-setup.${ext}
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: KothaFlow
+  deleteAppDataOnUninstall: false
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico
+  runAfterFinish: true

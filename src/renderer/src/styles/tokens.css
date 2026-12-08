@@ -1,0 +1,50 @@
+:root {
+  --font-ui: 'Instrument Sans Variable', 'Noto Sans Bengali Variable', 'Segoe UI', sans-serif;
+  --font-bangla: 'Noto Sans Bengali Variable', 'Nirmala UI', sans-serif;
+
+  --bg: #f3f2ee;
+  --bg-deep: #eae8e2;
+  --surface: #fbfbf8;
+  --surface-strong: #ffffff;
+  --surface-muted: #eeede8;
+  --surface-hover: #f4f3ef;
+
+  --ink: #0d0f0c;
+  --ink-strong: #050605;
+  --ink-soft: #383b35;
+  --muted: #5d6058;
+  --faint: #696c64;
+
+  --line: #d8d6cf;
+  --line-soft: #e4e2dc;
+  --line-strong: #bfbdb5;
+
+  --panel: #0b0c0b;
+  --panel-raised: #151714;
+  --on-dark: #f8f8f4;
+  --on-dark-soft: #c3c4bd;
+  --on-dark-muted: #90938a;
+  --on-dark-line: rgba(248, 248, 244, 0.14);
+
+  --danger-ink: #451b1b;
+  --danger-bg: #f2e9e7;
+
+  --radius-stage: 22px;
+  --radius-card: 18px;
+  --radius-control: 11px;
+  --radius-small: 8px;
+  --radius-pill: 999px;
+
+  --shadow-overlay: 0 24px 70px rgba(0, 0, 0, 0.3), 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow-toast: 0 14px 34px rgba(0, 0, 0, 0.16);
+
+  --ease-out: cubic-bezier(0.2, 0.72, 0.2, 1);
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 140ms;
+  --duration-mid: 240ms;
+  --duration-slow: 420ms;
+
+  --titlebar-height: 46px;
+  --sidebar-width: 228px;
+  --content-max: 1180px;
+}
